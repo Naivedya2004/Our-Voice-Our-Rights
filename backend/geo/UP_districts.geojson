@@ -1,0 +1,27 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "district_id": 1,
+        "name": "Lucknow"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[80.7, 26.7], [81.1, 26.7], [81.1, 27.0], [80.7, 27.0], [80.7, 26.7]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "district_id": 2,
+        "name": "Kanpur"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[80.2, 26.3], [80.6, 26.3], [80.6, 26.6], [80.2, 26.6], [80.2, 26.3]]]
+      }
+    }
+  ]
+}
